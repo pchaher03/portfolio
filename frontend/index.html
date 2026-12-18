@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      const t = localStorage.getItem('theme');
+      if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    </script>
+    <title>Pablo Chávez Hernández · Software & Data Engineer</title>
+    <meta name="description" content="Computer Science graduate building data pipelines, LLM tools and Go CLIs. Projects in SQL, Go, Python and C." />
+    <meta property="og:title" content="Pablo Chávez Hernández · Software & Cloud Engineer" />
+    <meta property="og:description" content="Computer Science graduate building data pipelines, LLM tools and Go CLIs. Projects in SQL, Go, Python and C." />
+    <meta property="og:url" content="https://pablochavez.dev" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

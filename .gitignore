@@ -1,0 +1,9 @@
+frontend/node_modules
+.DS_Store
+frontend/dist
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
