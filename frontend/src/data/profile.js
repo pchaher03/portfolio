@@ -4,7 +4,10 @@ export const profile = {
   email: 'pablochavezdev03@gmail.com',
   github: 'https://github.com/pchaher03',
   linkedin: 'https://www.linkedin.com/in/pablo-ch%C3%A1vez-hern%C3%A1ndez-893651411/',
-  cv: { en: '/cv.pdf', es: '/cv.pdf' }, // im working on these
+  cv: {
+    en: '/cv/pablo-chavez-cv-en.pdf',
+    es: '/cv/pablo-chavez-cv-es.pdf',
+  },
 
   en: {
     role: 'Software engineer',

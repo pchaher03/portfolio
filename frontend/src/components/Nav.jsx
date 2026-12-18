@@ -51,6 +51,7 @@ export default function Nav() {
             </ul>
             <a
               href={profile.cv[lang]}
+              download
               className="rounded-full border border-line px-3 py-1 font-mono text-xs transition-colors hover:border-ink"
             >
               cv.pdf

@@ -18,7 +18,7 @@ export default function Hero() {
         <a href="#projects" className="rounded-full bg-ink px-5 py-2.5 text-sm text-paper hover:bg-signal">
           {lang === 'es' ? 'Ver mi trabajo' : 'See my work'}
         </a>
-        <a href={profile.cv[lang]} className="rounded-full border border-line px-5 py-2.5 text-sm hover:border-ink">
+        <a href={profile.cv[lang]} download className="rounded-full border border-line px-5 py-2.5 text-sm hover:border-ink">
           {lang === 'es' ? 'Descargar CV' : 'Download CV'}
         </a>
       </div>

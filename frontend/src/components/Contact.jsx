@@ -39,7 +39,7 @@ export default function Contact() {
   const links = [
     ['GitHub', profile.github],
     ['LinkedIn', profile.linkedin],
-    ['CV', profile.cv[lang]],
+    ['CV', profile.cv[lang], true],
   ]
 
   return (
@@ -62,9 +62,9 @@ export default function Contact() {
         <output className="sr-only">{copied ? t.sr : ''}</output>
       </div>
       <ul className="mt-10 flex flex-wrap gap-6 text-sm">
-        {links.map(([label, href]) => (
+        {links.map(([label, href, download]) => (
           <li key={label}>
-            <a href={href} className="underline decoration-line underline-offset-4 hover:decoration-signal">
+            <a href={href} download={download || undefined} className="underline decoration-line underline-offset-4 hover:decoration-signal">
               {label}
             </a>
           </li>

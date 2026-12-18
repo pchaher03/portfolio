@@ -7,3 +7,5 @@ frontend/dist
 *.tfstate.*
 .terraform/
 *.tfvars
+# Generated live LLM context
+.context/
