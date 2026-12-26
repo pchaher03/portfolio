@@ -21,3 +21,14 @@ variable "github_repo" {
   type        = string
   default     = ""
 }
+
+variable "alert_email" {
+  description = "Where AWS sends the budget alert."
+  type        = string
+}
+
+variable "chat_daily_limit" {
+  description = "Most questions the chatbot answers per day, all visitors together."
+  type        = number
+  default     = 300
+}
