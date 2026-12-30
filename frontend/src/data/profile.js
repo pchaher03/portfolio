@@ -20,7 +20,6 @@ export const profile = {
       "Outside of software, I'm into math. I'm always working through a book, a course, or a lecture series, and I plan to pursue a master's in mathematics in the next few years.",
     ],
     now: [
-      'Reading: "Book of Proof" by Richard Hammack',
       'Learning: core AWS services',
       'Building: projects deployed on AWS',
     ],
@@ -37,7 +36,6 @@ export const profile = {
       'Fuera del software, me gustan las matemáticas. Siempre estoy avanzando en algún libro, curso o serie de clases, y planeo estudiar una maestría en matemáticas en los próximos años.',
     ],
     now: [
-      'Leyendo: "Book of Proof" de Richard Hammack',
       'Aprendiendo: servicios principales de AWS',
       'Construyendo: proyectos desplegados en AWS',
     ],

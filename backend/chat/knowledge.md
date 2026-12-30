@@ -5,9 +5,8 @@ Contact: pablochavezdev03@gmail.com
 GitHub: https://github.com/pchaher03
 
 # Now (last updated: December 2026)
-- Reading: "Book of Proof" by Richard Hammack
 - Learning: core AWS services
-- Building: projects deployed on AWS, including this website and this chatbot
+- Building: projects deployed on AWS
 
 # Experience
 Technical Support (social service), FCFM, UANL. August to December 2026.
@@ -16,16 +15,24 @@ Technical Support (social service), FCFM, UANL. August to December 2026.
   machines during programming contests. Locks revert on their own, even after a reboot.
 
 # Projects
-- Mathemus AI (in progress): a Socratic math tutor that gives hints instead of answers.
-  Python, FastAPI, Ollama, Phi-3.
+- Mathemus AI: a Socratic math tutor that gives hints instead of answers. A research
+  prototype that collects feedback on AI-assisted learning. FastAPI on AWS Lambda, Amazon
+  Bedrock (Qwen3 32B), DynamoDB for feedback, a React frontend on S3 and CloudFront, WAF
+  rate limits, all in Terraform. Estimated cost: 10 to 25 USD a month at prototype traffic.
+  Code: https://github.com/pchaher03/mathemus-ai
 - Data and AI job market audit: a pipeline in R, PostgreSQL, SQL and Docker Compose.
   It kept 636 job postings and found that only 188 were real junior or intern roles.
 - context-generate: an open-source Go tool that keeps an XML summary of a repository
   up to date for use with LLMs.
-- This portfolio: React and Vite on S3 and CloudFront, with Terraform.
+- contest-guard: a Windows 10/11 cli tool for blocking/allowing domains or IP addresses
+  during a period of time for programming contests.
+- This portfolio (pablochavez.dev): a site in English and Spanish built with React and Vite
+  on S3 and CloudFront, with Terraform. GitHub Actions deploys every push. This chatbot
+  runs on AWS Lambda and Amazon Bedrock.
+  Code: https://github.com/pchaher03/portfolio
 
 # Skills
-- Languages: Python, SQL, R, Go
+- Languages: Python, SQL, R, Go, C
 - Backend and AI: FastAPI, REST APIs, Ollama, prompt engineering, LLM evaluation
 - Cloud: AWS (S3, CloudFront, Route 53, ACM), Terraform, GitHub Actions, Docker
 

@@ -20,7 +20,8 @@ export default function Projects() {
     <Section id="projects" title={t.title}>
       <div className="grid gap-6 md:grid-cols-2">
         {featured.map((p, i) => (
-          <Reveal key={p.slug} delay={(i % 2) * 100} className="h-full">
+          // With an odd number of cards, the last one fills the row.
+          <Reveal key={p.slug} delay={(i % 2) * 100} className="h-full md:last:odd:col-span-2">
             <ProjectCard project={p} index={i} />
           </Reveal>
         ))}
